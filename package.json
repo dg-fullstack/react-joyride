@@ -1,6 +1,6 @@
 {
   "name": "@star/react-joyride",
-  "version": "2.9.3",
+  "version": "1.0.0",
   "description": "Create guided tours for your apps (React 19 compatible fork)",
   "author": "Star <star.fullstack@gmail.com>",
   "repository": {
@@ -40,7 +40,9 @@
     "@gilbarbara/deep-equal": "^0.3.1",
     "deep-diff": "^1.0.2",
     "deepmerge": "^4.3.1",
+    "dotenv": "^8.2.0",
     "is-lite": "^1.2.1",
+    "node-fetch": "^3.3.2",
     "react-floater": "^0.7.9",
     "react-innertext": "^1.1.5",
     "react-is": "^16.13.1",
@@ -89,7 +91,7 @@
     "vitest": "^2.1.5"
   },
   "scripts": {
-    "build": " npm run clean && tsup && ts-node scripts/fix-cjs.ts",
+    "build": "node init &&  npm run clean && tsup && ts-node scripts/fix-cjs.ts",
     "watch": "tsup --watch",
     "clean": "del-cli dist/*",
     "lint": "eslint --fix src test",
